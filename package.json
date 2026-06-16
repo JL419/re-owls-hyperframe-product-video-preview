@@ -1,0 +1,11 @@
+{
+  "name": "re-owls-hyperframe-product-video-preview",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lightweight HyperFrames Studio preview copy for the RE Owls product video.",
+  "scripts": {
+    "lint": "../re-owls-hyperframe-product-video/node_modules/.bin/hyperframes lint",
+    "inspect": "../re-owls-hyperframe-product-video/node_modules/.bin/hyperframes inspect --samples 3",
+    "preview": "../re-owls-hyperframe-product-video/node_modules/.bin/hyperframes preview --port=3003 --force-new --no-open"
+  }
+}
